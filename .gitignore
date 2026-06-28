@@ -1,0 +1,23 @@
+# Secrets — JANGAN PERNAH commit ke GitHub
+.env
+*.env.local
+*.env.production
+
+# n8n local data
+.n8n/
+n8n_data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Backup workflow exports
+*.json.bak
+workflow_backup_*/
